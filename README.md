@@ -9,7 +9,7 @@ Where a finding comes from a public training contest with a published answer key
 | Date | Target | Severity | Summary |
 |---|---|---|---|
 | 2026-08 | [Soulmate (CodeHawks First Flight #9)](./findings/2024-02-soulmate-self-soulmate.md) | Medium | A user can become their own soulmate by calling `mintSoulmateToken()` twice, bypassing the two-party design and enabling solo airdrop farming |
-
+| 2026-08 | [Stratax (CodeHawks First Flight #57)](./findings/2026-08-stratax-triage.md) | N/A — triage | Verified five automated High/Critical claims; four false positives (Chainlink-backed oracle, generic template matches), one real-but-low-severity Slither finding blocked by access controls |
 ## Process
 
 Each finding follows the same discipline:
